@@ -1,0 +1,1 @@
+Today we learnt 2 major hardware skills, soldering and woodworking. We were first split into 2 batches, alternating between woodworking and soldering. In woodworking, we constructed the rough base for a rubber stamp, which remains to be sanded and refined tomorrow. In soldering, we first practised with copper wire on a Zero PCB and later made our very own Blinky Badges.

@@ -1,0 +1,3 @@
+On our first day, we explored 2 major hardware skills: soldering and woodworking. We first split up into two groups and explored each skill one at a time. In soldering, we practised on a Zero PCB before moving on to a blinky badge with LEDs and resistors for further practice. In woodworking, we learnt about the different tools and their purpose. We also made an 80mm x 40mm wooden block which will be the head for the stamp. We first measured the wood and then used saws to cut it.
+<img width="600" alt="IMG_0459" src="https://github.com/user-attachments/assets/420c2c50-bc9a-4057-bcb4-1bb81c9e2ada" />
+<img width="600" alt="IMG_0461" src="https://github.com/user-attachments/assets/2ef45665-68a5-4ef0-8cb9-f14dd5313d06" />

@@ -1,6 +1,1 @@
-## DAY 3
-
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
-___
+We started our 3rd day by watching TED talks from famous makers. They talked about how making is an open-source community, which makes it easier to use parts of other people's work and combine them to create your own project. After that, we started prototyping for our project. We first received all our components and organised them so it became easier to use. Then we tested each component individually, which helped us make sure that there were no faulty components. Next, we built circuits on breadboards to see how the components worked together and which connections we needed. We also found datasheets for all the components and added them to GitHub so it's easy for everyone to access them in one location. We also documented all of our circuits and code so that we could see the progress that we made and other people could have access to whatever we made and created. 

@@ -1,6 +1,1 @@
-## DAY 2
-
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
-___
+On our second day, we explored power tools and how to prototype. In power tools, we made the handle for our stamp. We used a bandsaw and an electric sander to cut our block of wood. We then marked a spot and drilled a hole into the head and handle to screw them together. We also saw how our stamp was being 3D printed, as well as other parts being laser cut. In prototyping, we explored how to prototype, in what order to go about prototyping and what tools we can use to help us prototype. 

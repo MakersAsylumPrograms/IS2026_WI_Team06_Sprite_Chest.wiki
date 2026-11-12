@@ -1,19 +1,17 @@
 ## Project Title
-Write the name of your project here.
-Example: “Smart Composting System”
+SpriteChest 
 ___
 
 ## Problem Statement
-Briefly describe the problem you're solving and why it matters.
-Example: “Urban homes lack consistent plant care when owners are away. This system automates watering based on soil moisture levels.”
+We are making a box with a robotic arm connected to a wand that controls the arm. Its purpose is to be fun or to grab things at a distance so you don't have to
 ___
 
 ## Solution
-Summarize how your project solves the problem using technology/design.
+We are using a wireless connection between two ESP32s, one connected to an IMU sensor and one to Servo motors.
 ___
 
 ## Additional Information
-Is there any additional information you would like to share about this project - inspiration, future goals etc
+N.A
 ___
 
 ## TLDR

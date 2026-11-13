@@ -1,8 +1,6 @@
-## 🔗 Block and Circuit Diagram
+[## 🔗 Block and Circuit Diagram
 
-> _Add your circuit diagram and system architecture here._  
-> _Add the URL of the page created in CirkitDesigner or other similar tool that was used to generate the circuit diagram._  
-> _Upload your image in the repo (SVG and PNG) and embed it:_  
+https://app.cirkitdesigner.com/project/6c1c9d7b-e7f6-4f45-95b9-d4123ba77d81
 
 ---
 

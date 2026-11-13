@@ -1,6 +1,1 @@
-## DAY 5
-
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
-___
+On the fifth day, our robotic arm broke down, so we had to 3D print a new one and assemble it from scratch again. We completed all our circuits and code. We connected the two ESP32s and made the MPU6050 and SG90 communicate via the ESP32s. We also completed soldering our wand circuit on a Zero PCB perfboard and wired the MPU6050 and ESP32 using the connections given in the datasheets of both. 

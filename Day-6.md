@@ -1,6 +1,1 @@
-## DAY 6
-
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
-___
+Our 6th day was our final day to complete our prototype. We completed assembling our robotic arm, tested the wireless connection between the two ESP32s while connected to the arm, and programmed the servos in the arm to move to how much we wanted it to. We also soldered the circuit for the robotic arm. In the CAD sector, we finished designing the enclosures for both the wand and the robotic arm, which will be printed tomorrow. The PCBs will also be connected to the CAD design so our project will be completed and look finished
